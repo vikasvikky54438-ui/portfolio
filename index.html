@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vikas | BCA Student & Web Developer</title>
+    <meta name="description" content="Portfolio of Vikas, a BCA student building web apps with HTML, CSS, JavaScript and Python Flask. Projects: FileHub, ExpenseFlow, VIKKER, FOREBI and QR Attend.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="particles-js" aria-hidden="true"></div>
+
+<header class="site-header">
+    <div class="container header-inner">
+        <a href="#home" class="logo">Vikas</a>
+
+        <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="siteNav">
+            <span></span><span></span><span></span>
+        </button>
+
+        <nav id="siteNav" class="site-nav">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact" class="nav-cta">Contact</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <!-- HERO -->
+    <section id="home" class="hero">
+        <div class="container hero-grid">
+            <div class="hero-copy">
+                <h1>I'm Vikas, a BCA student who builds web apps.</h1>
+                <p class="typing-line"><span id="typing"></span><span class="caret" aria-hidden="true"></span></p>
+                <p class="lead">
+                    I work with HTML, CSS, JavaScript and Python. My latest projects are
+                    FileHub, a file-sharing app, and ExpenseFlow, an expense tracker, both
+                    live on the web. I also built VIKKER, a cybersecurity dashboard for
+                    Windows, and FOREBI, a media player.
+                </p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary">View projects</a>
+                    <a href="#contact" class="btn btn-ghost">Get in touch</a>
+                </div>
+            </div>
+
+            <div class="code-card" aria-hidden="true">
+                <div class="frame-bar"><i></i><i></i><i></i><span>vikas.js</span></div>
+<pre><code><span class="k">const</span> vikas = {
+  role: <span class="s">"BCA student"</span>,
+  focus: [<span class="s">"Web development"</span>, <span class="s">"Python"</span>],
+  stack: [<span class="s">"HTML"</span>, <span class="s">"CSS"</span>, <span class="s">"JavaScript"</span>, <span class="s">"Flask"</span>],
+  liveProjects: <span class="n">3</span>,
+  openTo: <span class="s">"Internships"</span>,
+};</code></pre>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+        <div class="container">
+            <h2 class="section-title">About me</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>
+                        I'm a Bachelor of Computer Applications (BCA) student from India.
+                        I like turning an idea into something people can open in a browser,
+                        and I learn best by building real projects.
+                    </p>
+                    <p>
+                        My goal is to become a professional software developer. I'm looking
+                        for internships where I can gain real-world experience and work
+                        with a team.
+                    </p>
+                </div>
+
+                <dl class="facts">
+                    <div><dt>Studying</dt><dd>BCA</dd></div>
+                    <div><dt>Location</dt><dd>India</dd></div>
+                    <div><dt>Focus</dt><dd>Web development, Python</dd></div>
+                    <div><dt>Looking for</dt><dd>Internships</dd></div>
+                </dl>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+        <div class="container">
+            <h2 class="section-title">Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-group">
+                    <h3>Front end</h3>
+                    <ul>
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>JavaScript <span class="level">(basic)</span></li>
+                    </ul>
+                </div>
+                <div class="skill-group">
+                    <h3>Back end</h3>
+                    <ul>
+                        <li>Python <span class="level">(basic)</span></li>
+                        <li>Flask</li>
+                        <li>User login and accounts</li>
+                    </ul>
+                </div>
+                <div class="skill-group">
+                    <h3>Tools</h3>
+                    <ul>
+                        <li>Git</li>
+                        <li>GitHub</li>
+                        <li>Render</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+
+            <div class="project-grid">
+
+                <!-- FileHub -->
+                <article class="project app">
+                    <div class="frame">
+                        <div class="frame-bar"><i></i><i></i><i></i><span>filehub-a5a5.onrender.com</span></div>
+                        <div class="frame-body">
+                            <!-- To show a real screenshot, save it as images/filehub.png -->
+                            <img class="shot" src="images/filehub.png" alt="FileHub home page" onerror="this.remove()">
+                            <div class="mock">
+                                <strong>FileHub</strong>
+                                <span class="mock-line">Welcome to FileHub</span>
+                                <span class="mock-pills"><b>All</b><b>Image</b><b>Music</b></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-body">
+                        <h3>FileHub</h3>
+                        <p>
+                            A file-sharing website built with Python Flask. Visitors can browse
+                            files by category, search, and download them. Users can register and
+                            log in, and an admin login manages the files.
+                        </p>
+                        <ul class="tags">
+                            <li>Python</li>
+                            <li>Flask</li>
+                            <li>HTML</li>
+                            <li>CSS</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="https://filehub-a5a5.onrender.com/" target="_blank" rel="noopener" class="btn btn-primary">Live demo</a>
+                            <a href="https://github.com/vikasvikky54438-ui" target="_blank" rel="noopener" class="btn btn-ghost">GitHub</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- ExpenseFlow -->
+                <article class="project app">
+                    <div class="frame">
+                        <div class="frame-bar"><i></i><i></i><i></i><span>expense-tracker-ipap.onrender.com</span></div>
+                        <div class="frame-body">
+                            <!-- To show a real screenshot, save it as images/expenseflow.png -->
+                            <img class="shot" src="images/expenseflow.png" alt="ExpenseFlow login page" onerror="this.remove()">
+                            <div class="mock">
+                                <strong>ExpenseFlow</strong>
+                                <span class="mock-line">Welcome back! Login to manage your finances.</span>
+                                <span class="mock-pills"><b>Login</b><b>Register</b></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-body">
+                        <h3>ExpenseFlow</h3>
+                        <p>
+                            An expense tracker that helps users manage their finances. Each person
+                            registers for an account and logs in to see their own data.
+                        </p>
+                        <ul class="tags">
+                            <li>Web app</li>
+                            <li>User accounts</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="https://expense-tracker-ipap.onrender.com/" target="_blank" rel="noopener" class="btn btn-primary">Live demo</a>
+                            <a href="https://github.com/vikasvikky54438-ui" target="_blank" rel="noopener" class="btn btn-ghost">GitHub</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- VIKKER -->
+                <article class="project app">
+                    <div class="frame">
+                        <div class="frame-bar"><i></i><i></i><i></i><span>VIKKER desktop app</span></div>
+                        <div class="frame-body">
+                            <!-- To show a real screenshot, save it as images/vikker.png -->
+                            <img class="shot" src="images/vikker.png" alt="VIKKER dashboard" onerror="this.remove()">
+                            <div class="mock">
+                                <strong>VIKKER</strong>
+                                <span class="mock-line">Domain OSINT, network tools and security alerts</span>
+                                <span class="mock-pills"><b>OSINT</b><b>Network</b><b>Security</b></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-body">
+                        <h3>VIKKER</h3>
+                        <p>
+                            A cybersecurity dashboard that runs as a Windows desktop app. It looks up
+                            public information about a domain (WHOIS, subdomains, technologies,
+                            reputation), checks devices and ports on my own network, and watches for
+                            suspicious activity with a honeypot and USB alerts. Every investigation
+                            is saved and can be exported as a PDF report.
+                        </p>
+                        <ul class="tags">
+                            <li>Python</li>
+                            <li>Flask</li>
+                            <li>Cybersecurity</li>
+                            <li>SQLite</li>
+                        </ul>
+                        <div class="project-links">
+                            <!-- Replace with the link to your VIKKER repository -->
+                            <a href="https://github.com/vikasvikky54438-ui" target="_blank" rel="noopener" class="btn btn-primary">Source code</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- FOREBI -->
+                <article class="project app">
+                    <div class="frame">
+                        <div class="frame-bar"><i></i><i></i><i></i><span>FOREBI media player</span></div>
+                        <div class="frame-body">
+                            <!-- To show a real screenshot, save it as images/forebi.png -->
+                            <img class="shot" src="images/forebi.png" alt="FOREBI media player" onerror="this.remove()">
+                            <div class="mock">
+                                <strong>FOREBI</strong>
+                                <span class="mock-line">Audio and video player with a playlist</span>
+                                <span class="mock-pills"><b>Audio</b><b>Video</b><b>Playlist</b></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-body">
+                        <h3>FOREBI</h3>
+                        <p>
+                            A media player that runs in the browser. It plays audio and video files
+                            from a playlist and has its own menus and controls. The whole player is
+                            built in one HTML file with CSS and JavaScript.
+                        </p>
+                        <ul class="tags">
+                            <li>HTML</li>
+                            <li>CSS</li>
+                            <li>JavaScript</li>
+                        </ul>
+                        <div class="project-links">
+                            <!-- Replace with your FOREBI repository or live link -->
+                            <a href="https://github.com/vikasvikky54438-ui" target="_blank" rel="noopener" class="btn btn-primary">Source code</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- QR Attend -->
+                <article class="project app">
+                    <div class="frame">
+                        <div class="frame-bar"><i></i><i></i><i></i><span>vikasvikky.pythonanywhere.com</span></div>
+                        <div class="frame-body">
+                            <!-- To show a real screenshot, save it as images/qrattend.png -->
+                            <img class="shot" src="images/qrattend.png" alt="QR Attend admin dashboard" onerror="this.remove()">
+                            <div class="mock">
+                                <strong>QR Attend</strong>
+                                <span class="mock-line">Attendance by QR code, with an admin dashboard</span>
+                                <span class="mock-pills"><b>QR</b><b>Sessions</b><b>Reports</b></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-body">
+                        <h3>QR Attend</h3>
+                        <p>
+                            An attendance system for classrooms. The admin generates a QR code for
+                            each session, and students scan it and enter their roll number to mark
+                            attendance. A QR code expires after 10 minutes, and each phone can mark
+                            attendance only once per session. The admin dashboard shows live
+                            statistics, searchable records and sessions, and CSV reports for Excel.
+                        </p>
+                        <ul class="tags">
+                            <li>Python</li>
+                            <li>Flask</li>
+                            <li>SQLite</li>
+                            <li>HTML</li>
+                            <li>CSS</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="https://vikasvikky.pythonanywhere.com/" target="_blank" rel="noopener" class="btn btn-primary">Live demo</a>
+                            <a href="https://github.com/vikasvikky54438-ui/qr-attend" target="_blank" rel="noopener" class="btn btn-ghost">GitHub</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <p class="note">If a demo is asleep, the first load can take a little while. Please give it a moment.</p>
+
+            <div class="project-row">
+                <article class="project">
+                    <h3>Portfolio website</h3>
+                    <p>
+                        The site you're on now. A responsive personal portfolio built
+                        with HTML, CSS and JavaScript.
+                    </p>
+                    <ul class="tags">
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>JavaScript</li>
+                    </ul>
+                </article>
+
+                <!-- Add new projects by copying one of these <article class="project"> blocks -->
+                <article class="project">
+                    <h3>More on GitHub</h3>
+                    <p>
+                        I'm always building something new. Newer projects and practice
+                        code are on my GitHub profile.
+                    </p>
+                    <div class="project-links">
+                        <a href="https://github.com/vikasvikky54438-ui" target="_blank" rel="noopener" class="text-link">Open GitHub profile</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+        <div class="container">
+            <h2 class="section-title">Contact</h2>
+            <p class="contact-intro">
+                I'm open to internships and entry-level roles. Send me a message and I'll reply as soon as I can.
+            </p>
+            <ul class="contact-list">
+                <li>
+                    <span>Email</span>
+                    <a href="mailto:vikasvikky54438@email.com">vikasvikky54438@email.com</a>
+                </li>
+                <li>
+                    <span>GitHub</span>
+                    <a href="https://github.com/vikasvikky54438-ui" target="_blank" rel="noopener">github.com/vikasvikky54438-ui</a>
+                </li>
+            </ul>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="container">
+        <p>© <span id="year">2026</span> Vikas. Built with HTML, CSS and JavaScript.</p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
